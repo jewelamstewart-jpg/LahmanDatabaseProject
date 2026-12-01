@@ -3,7 +3,7 @@ Utilized CTE stacks, subqueries, and Joins to analyze specific data points, inve
 
 
 # SQL Query Analysis:
-[Review the SQL Analysis](./sql/Lahman-project-winnie-the-pooh-JEWEL.sql)
+[Review the SQL Analysis](./Lahman-project-winnie-the-pooh-JEWEL.sql)
 
 
 The data points specifically requested are as follows:
@@ -48,4 +48,4 @@ The data points specifically requested are as follows:
 ## Lahman Baseball Database Exercise
 - This data has been made available [online](http://www.seanlahman.com/baseball-archive/statistics/) by Sean Lahman
 - A data dictionary is included with the files for this project.
-- [The Lahman Database ERD] (./images/lahman_baseball_ERD.png)
+- [The Lahman Database ERD](./images/lahman_baseball_ERD.png)
