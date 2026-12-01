@@ -3,7 +3,7 @@ Utilized CTE stacks, subqueries, and Joins to analyze specific data points, inve
 
 
 # SQL Query Analysis:
-./sql/Lahman-project-winnie-the-pooh-JEWEL.sql
+./sql/Analysis via SQL.sql
 
 
 The data points specifically requested are as follows:
