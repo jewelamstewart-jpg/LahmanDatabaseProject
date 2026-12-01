@@ -3,7 +3,7 @@ Utilized CTE stacks, subqueries, and Joins to analyze specific data points, inve
 
 
 # SQL Query Analysis:
-[Review the SQL Analysis](https://github.com/jewelamstewart-jpg/LahmanDatabaseProject/blob/main/sql/lahman_analysis_sql.sql)
+[Review the SQL Analysis](https://github.com/jewelamstewart-jpg/LahmanDatabaseProject/blob/main/sql/lahman_analysis_sql)
 
 
 The data points specifically requested are as follows:
