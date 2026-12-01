@@ -1,6 +1,11 @@
 # Lahman Database Project
 Utilized CTE stacks, subqueries, and Joins to analyze specific data points, investigate correlations, and accomplish a tangible data-set of answers towards the team’s given hypotheses.
 
+
+# SQL Query Analysis:
+./sql/Lahman-project-winnie-the-pooh-JEWEL.sql
+
+
 The data points specifically requested are as follows:
 
 **Initial Questions**
