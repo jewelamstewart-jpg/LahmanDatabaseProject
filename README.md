@@ -46,6 +46,6 @@ The data points specifically requested are as follows:
 
 
 ## Lahman Baseball Database Exercise
-- this data has been made available [online](http://www.seanlahman.com/baseball-archive/statistics/) by Sean Lahman
+- This data has been made available [online](http://www.seanlahman.com/baseball-archive/statistics/) by Sean Lahman
 - A data dictionary is included with the files for this project.
-  
+- The Lahman Database ERD: ./images/lahman_baseball_ERD.png
