@@ -1,11 +1,6 @@
 # Lahman Database Project
 Utilized CTE stacks, subqueries, and Joins to analyze specific data points, investigate correlations, and accomplish a tangible data-set of answers towards the team’s given hypotheses.
 
-
-# SQL Query Analysis:
-[Review the SQL Analysis](https://github.com/jewelamstewart-jpg/LahmanDatabaseProject/blob/main/sql/lahman_analysis_sql)
-
-
 The data points specifically requested are as follows:
 
 **Initial Questions**
